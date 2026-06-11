@@ -1,0 +1,13 @@
+{
+  "name": "army-drdo-workspace",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix server start",
+    "server": "npm --prefix server start",
+    "dashboard": "npm --prefix dashboard run dev",
+    "build:dashboard": "npm --prefix dashboard run build"
+  },
+  "dependencies": {
+    "firebase": "^12.14.0"
+  }
+}

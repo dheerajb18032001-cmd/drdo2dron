@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build output
+dist/
+build/
+
+# Firebase
+.firebase/
+
+# Env & secrets
+.env
+.env.local
+server/serviceAccountKey.json
+python-simulator/serviceAccountKey.json
+*.serviceAccount.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.DS_Store

@@ -1,0 +1,22 @@
+rules_version = '2';
+
+// Firestore security rules for the drone detection demo.
+// The server writes using the Admin SDK (bypasses rules). These rules govern
+// any client/browser access. For a demo we allow read-only access and deny
+// client writes; tighten with Firebase Auth before any real deployment.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /drones/{droneId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /detections/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /alerts/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}
